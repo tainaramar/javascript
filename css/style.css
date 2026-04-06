@@ -10,6 +10,7 @@ img{
 
 ul{
     list-style: none;
+
 }
 
 body{
@@ -25,4 +26,24 @@ body{
     margin-top: 2em;
     margin-bottom: 2em;
     background: #fb5;
+
+}
+
+.menu ul{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.menu li a{
+    display: block;
+    padding: 10px;
+    margin-right: 10px;
+    color: #222;
+    text-decoration: none;
+    font-family: monospace;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+
 }
